@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <Button
+        android:id="@+id/button_call"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hacer llamada a nro. 1"
+        android:layout_marginTop="16dp" android:onClick="makePhoneCall"/>
+
+    <Button
+        android:id="@+id/button_call2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hacer llamada a nro. 2"
+        android:layout_marginTop="16dp" android:onClick="makePhoneCall2"/>
+
+    <Button
+
+        android:id="@+id/button_sms"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enviar SMS a nro. 1"
+        android:layout_marginTop="16dp"
+        android:onClick="sendSMS"/>
+
+    <Button
+
+        android:id="@+id/button_sms2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enviar SMS a otro nro. 2"
+        android:layout_marginTop="16dp"
+        android:onClick="sendSMS2"/>
+
+</LinearLayout>
